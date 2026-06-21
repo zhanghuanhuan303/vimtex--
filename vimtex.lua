@@ -5,7 +5,7 @@ return {
     lazy = false,
     init = function()
       vim.g.vimtex_compiler_method = "latexmk"
-      vim.g.vimtex_view_method = "zathura"
+      vim.g.vimtex_view_method = "skim"
 
       -- 正确的 latexmk 配置（关键修改）
       vim.g.vimtex_compiler_latexmk = {
